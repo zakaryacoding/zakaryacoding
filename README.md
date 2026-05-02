@@ -1,9 +1,6 @@
 ## Hi, I'm Zakarya 👋
 
 I'm an **MSc Artificial Intelligence** student passionate about building intelligent systems and solving complex problems through code.
-
----
-
 <p align="center">
   <i> Learning to turn data into decisions</i>
 </p>
